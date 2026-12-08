@@ -1176,27 +1176,59 @@ export default function App() {
               {t("Contact us directly on LINE for larger-volume orders.")}
             </p>
           </div>
-          <button
-            type="button"
-            onClick={() => setLineQrOpen(true)}
-            className="inline-flex w-fit items-center gap-3 rounded-full bg-[#f4c95d] px-6 py-4 text-xs font-extrabold uppercase tracking-[0.12em] text-[#10263f] transition hover:bg-white"
-          >
-            <svg
-              aria-hidden="true"
-              className="size-4"
-              fill="none"
-              viewBox="0 0 20 20"
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => setLineQrOpen(true)}
+              className="inline-flex w-fit items-center gap-3 rounded-full bg-[#f4c95d] px-6 py-4 text-xs font-extrabold uppercase tracking-[0.12em] text-[#10263f] transition hover:bg-white"
             >
-              <path
-                d="M16.5 9c0 3.3-3 6-6.7 6-.7 0-1.4-.1-2-.3L4 17l1.1-3.4A5.7 5.7 0 0 1 3 9c0-3.3 3-6 6.7-6s6.8 2.7 6.8 6Z"
-                stroke="currentColor"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="1.4"
-              />
-            </svg>
-            {t("Contact us on LINE")}
-          </button>
+              <svg
+                aria-hidden="true"
+                className="size-4"
+                fill="none"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M16.5 9c0 3.3-3 6-6.7 6-.7 0-1.4-.1-2-.3L4 17l1.1-3.4A5.7 5.7 0 0 1 3 9c0-3.3 3-6 6.7-6s6.8 2.7 6.8 6Z"
+                  stroke="currentColor"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="1.4"
+                />
+              </svg>
+              {t("Contact us on LINE")}
+            </button>
+
+            <a
+              href="https://maps.app.goo.gl/4ZU8bDA3pW56CpcQ9"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex w-fit items-center gap-2.5 rounded-full border border-white/25 px-6 py-4 text-xs font-extrabold uppercase tracking-[0.12em] text-white transition hover:bg-white hover:text-[#10263f]"
+            >
+              <svg
+                aria-hidden="true"
+                className="size-4"
+                fill="none"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M10 17.5s5.5-4.7 5.5-9.2a5.5 5.5 0 1 0-11 0c0 4.5 5.5 9.2 5.5 9.2Z"
+                  stroke="currentColor"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="1.4"
+                />
+                <circle
+                  cx="10"
+                  cy="8.3"
+                  r="1.8"
+                  stroke="currentColor"
+                  strokeWidth="1.4"
+                />
+              </svg>
+              {t("View on Google Maps")}
+            </a>
+          </div>
         </div>
       </section>
 
