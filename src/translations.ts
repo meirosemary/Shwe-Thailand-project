@@ -67,6 +67,7 @@ const my: Dictionary = {
   "Contact us directly on LINE for larger-volume orders.":
     "အရေအတွက်များသော အော်ဒါများအတွက် LINE မှ တိုက်ရိုက်ဆက်သွယ်ပါ။",
   "Contact us on LINE": "LINE မှ ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ",
+  "View on Google Maps": "Google Maps တွင် ကြည့်ရန်",
   "Bio-Carbon & Charcoal · Coconut Milk · Salts":
     "ဇီဝကာဗွန်နှင့် မီးသွေး · အုန်းနို့ · ဆား",
   "PDF preview · Use the viewer controls to zoom or print.":
@@ -315,6 +316,7 @@ const th: Dictionary = {
   "Buying in bulk?": "ต้องการสั่งจำนวนมาก?",
   "Contact us directly on LINE for larger-volume orders.": "ติดต่อเราโดยตรงทาง LINE สำหรับคำสั่งซื้อจำนวนมาก",
   "Contact us on LINE": "ติดต่อเราทาง LINE",
+  "View on Google Maps": "ดูบน Google Maps",
   "Bio-Carbon & Charcoal · Coconut Milk · Salts": "ถ่านชีวภาพและถ่าน · กะทิ · เกลือ",
   "PDF preview · Use the viewer controls to zoom or print.":
     "ตัวอย่าง PDF · ใช้เครื่องมือเพื่อขยายหรือพิมพ์",
@@ -505,3 +507,4 @@ export function translate(locale: Locale, value: string) {
   if (locale === "en") return value;
   return dictionaries[locale][value] ?? value;
 }
+
